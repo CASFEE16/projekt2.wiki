@@ -11,7 +11,7 @@ von Radio Sendungen unterstützen.
 
 ### Benutzerverwaltung
 
-Moderatoren und Hörer von Radiosendungen können sich bei der Applikationen registrieren und ihr Konto verwalten.
+Moderatoren und Höhrer von Radiosendungen können sich bei der Applikationen registrieren und ihr Konto verwalten.
 Sie können sich an- und abmelden.
 
 ### Vorschläge (Hörer/Moderatoren)
