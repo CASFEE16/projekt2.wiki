@@ -7,7 +7,7 @@ Name: Projekt 2 "Radio-App"
 Die Applikation soll Radio Moderatoren bei der Recherche, Durchführung und Nachbearbeitung 
 von Radio Sendungen unterstützen. 
 
-Sie richtet sich in erster Linie an Moderatoren einer Sendung, wenn genügend Zeit zur Verfügung werden aber auch Funktionen für Hörer integriert.
+Sie richtet sich in erster Linie an Moderatoren einer Sendung, wenn genügend Zeit zur Verfügung steht werden aber auch Funktionen für Hörer integriert.
 
 ## Module
 
